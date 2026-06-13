@@ -1,0 +1,19 @@
+{
+  "info": {
+    "_postman_id": "de352088-091f-4cdc-8213-71835dfc73c6",
+    "name": "covid19_tracker_india",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48159843",
+    "_collection_link": "https://go.postman.co/collection/48159843-de352088-091f-4cdc-8213-71835dfc73c6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "covidstatecases",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
